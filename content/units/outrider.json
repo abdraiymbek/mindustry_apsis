@@ -1,0 +1,70 @@
+{
+  "name": "Outrider",
+  "description": "Indirect fire outranges light base defenses. Vulnerable without an escort.",
+  "type": "mech",
+  "flying": false,
+  "speed": 0.56,
+  "health": 1020,
+  "armor": 4,
+  "hitSize": 15,
+  "rotateSpeed": 5,
+  "engineSize": 0,
+  "engineOffset": 6.9,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "outrider-gun",
+      "x": 3.9,
+      "y": 0,
+      "shootY": 6.3,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 82,
+      "recoil": 1.4,
+      "shootSound": "shootArtillerySmall",
+      "bullet": {
+        "type": "ArtilleryBulletType",
+        "speed": 4,
+        "lifetime": 65,
+        "splashDamage": 83,
+        "splashDamageRadius": 24,
+        "hitEffect": "blastExplosion",
+        "despawnEffect": "blastExplosion",
+        "width": 16,
+        "height": 16,
+        "trailLength": 12,
+        "trailWidth": 2.8
+      }
+    }
+  ],
+  "requirements": {
+    "block": "works",
+    "time": 1560,
+    "requirements": [
+      "plate/46",
+      "wafer/22",
+      "cermet/18"
+    ]
+  },
+  "research": {
+    "parent": "apsis-works",
+    "planet": "meridian",
+    "requirements": [
+      "plate/184",
+      "wafer/88",
+      "cermet/72"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "blue-cut"
+      }
+    ]
+  },
+  "targetAir": false
+}

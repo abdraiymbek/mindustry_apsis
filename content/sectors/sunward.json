@@ -1,0 +1,27 @@
+{
+  "name": "02  Sunward Shelf",
+  "planet": "meridian",
+  "sector": 12,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "A clear western terrace gets 180% sunlight. Put the grid there or burn anthracite to save space. Keep this sector making wafers after capture. It can power a whole fleet of cargo pads.",
+  "research": {
+    "parent": "apsis-first-light",
+    "planet": "meridian",
+    "requirements": [
+      "plate/110"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "first-light"
+      }
+    ]
+  },
+  "difficulty": 2,
+  "captureWave": 22,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.7
+}

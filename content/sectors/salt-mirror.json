@@ -1,0 +1,27 @@
+{
+  "name": "06  Salt Mirror",
+  "planet": "meridian",
+  "sector": 14,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "Brine left lithium seams on both shores. Pumps and isotope separation compete with the guns for grid capacity. Save a dry site for fusion and reserve the brightest bank for restart power.",
+  "research": {
+    "parent": "apsis-dead-reckoning",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/160"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "dead-reckoning"
+      }
+    ]
+  },
+  "difficulty": 6,
+  "captureWave": 33,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.4
+}

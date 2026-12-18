@@ -1,0 +1,27 @@
+{
+  "name": "11  Mass Driver",
+  "planet": "meridian",
+  "sector": 5,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "Hold the launch bed against converging assault groups. Assemble orbital trusses here or feed the project from old industrial districts. Set aside room for the final array.",
+  "research": {
+    "parent": "apsis-long-baseline",
+    "planet": "meridian",
+    "requirements": [
+      "truss/120"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "long-baseline"
+      }
+    ]
+  },
+  "difficulty": 10,
+  "captureWave": 39,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.4
+}

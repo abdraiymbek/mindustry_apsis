@@ -1,0 +1,29 @@
+{
+  "name": "12  Apogee",
+  "planet": "meridian",
+  "sector": 17,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "Four cores control the far end of the launch corridor. Break the nearer pair to open a staging ground. Watch for the counterattack. After victory, reopen the launch corridor and research orbital power for your oldest factories.",
+  "research": {
+    "parent": "apsis-mass-driver",
+    "planet": "meridian",
+    "requirements": [
+      "truss/360",
+      "optic/360",
+      "coilpack/450"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "mass-driver"
+      }
+    ]
+  },
+  "difficulty": 10,
+  "captureWave": 0,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": true,
+  "startWaveTimeMultiplier": 2.4
+}

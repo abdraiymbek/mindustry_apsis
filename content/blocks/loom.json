@@ -1,0 +1,54 @@
+{
+  "name": "Tape press",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 3,
+  "requirements": [
+    "cermet/38",
+    "wafer/55"
+  ],
+  "description": "Lays carbon tapes in alternating directions for lightweight armor.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-sinter-kiln",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/114",
+      "wafer/165"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "blue-cut"
+      }
+    ]
+  },
+  "craftTime": 90,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": false,
+  "consumes": {
+    "power": 3.5,
+    "items": [
+      "hardcoal/3",
+      "cermet/1"
+    ]
+  },
+  "outputItem": "laminate/2",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "74f7ee"
+      }
+    ]
+  }
+}

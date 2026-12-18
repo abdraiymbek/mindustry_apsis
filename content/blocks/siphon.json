@@ -1,0 +1,24 @@
+{
+  "name": "Shore pump",
+  "type": "Pump",
+  "category": "liquid",
+  "size": 2,
+  "requirements": [
+    "iron-sand/18"
+  ],
+  "description": "Place on open water. Supplies cooling without grid power.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-auger",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "pumpAmount": 0.17,
+  "liquidCapacity": 65,
+  "drawer": {
+    "type": "DrawDefault"
+  }
+}

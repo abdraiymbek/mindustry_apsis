@@ -1,0 +1,9 @@
+{
+  "type": "OreBlock",
+  "itemDrop": "osmir",
+  "variants": 3,
+  "wallOre": false,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

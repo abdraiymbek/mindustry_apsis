@@ -1,0 +1,67 @@
+{
+  "name": "Zenith battery",
+  "type": "PowerTurret",
+  "category": "turret",
+  "size": 5,
+  "requirements": [
+    "truss/64",
+    "optic/110",
+    "coilpack/125"
+  ],
+  "description": "A fusion-powered missile battery. Fires a ten-round guided salvo. Shield its blind spot.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-linac",
+    "planet": "meridian",
+    "requirements": [
+      "truss/192",
+      "optic/330",
+      "coilpack/375"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "long-baseline"
+      }
+    ]
+  },
+  "range": 440,
+  "reload": 118,
+  "rotateSpeed": 4,
+  "health": 6750,
+  "shootSound": "shootMissile",
+  "hasPower": true,
+  "hasLiquids": true,
+  "liquidCapacity": 40,
+  "consumes": {
+    "coolant": {
+      "amount": 0.13
+    },
+    "power": 38
+  },
+  "minRange": 92,
+  "shoot": {
+    "type": "ShootPattern",
+    "shots": 10,
+    "shotDelay": 4
+  },
+  "inaccuracy": 18,
+  "shootType": {
+    "type": "MissileBulletType",
+    "damage": 213,
+    "splashDamage": 138.45000000000002,
+    "splashDamageRadius": 42,
+    "speed": 6,
+    "lifetime": 85,
+    "homingPower": 0.095,
+    "homingRange": 140,
+    "trailLength": 13,
+    "trailWidth": 2,
+    "trailColor": "70e6dc",
+    "hitEffect": "blastExplosion",
+    "despawnEffect": "blastExplosion"
+  }
+}

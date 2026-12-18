@@ -1,0 +1,61 @@
+{
+  "name": "Optical stepper",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 4,
+  "requirements": [
+    "laminate/90",
+    "coilpack/60",
+    "cermet/90"
+  ],
+  "description": "Prints light guides on logic wafers. Scale this line for autonomous capital ships.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-winder",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/270",
+      "coilpack/180",
+      "cermet/270"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "craftTime": 125,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": true,
+  "consumes": {
+    "power": 10,
+    "items": [
+      "wafer/3",
+      "rock-crystal/2",
+      "osmir/1"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.18
+    }
+  },
+  "outputItem": "optic/2",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "74f7ee"
+      }
+    ]
+  }
+}

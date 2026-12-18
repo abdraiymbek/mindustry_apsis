@@ -1,0 +1,80 @@
+{
+  "name": "Breakwater",
+  "type": "ItemTurret",
+  "category": "turret",
+  "size": 3,
+  "requirements": [
+    "plate/90",
+    "cermet/55",
+    "wafer/35"
+  ],
+  "description": "Ballistic fire reaches over cover. Keep a short-range gun inside the minimum radius.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-prism",
+    "planet": "meridian",
+    "requirements": [
+      "plate/270",
+      "cermet/165",
+      "wafer/105"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "range": 284,
+  "reload": 86,
+  "rotateSpeed": 4,
+  "health": 2430,
+  "shootSound": "shootRipple",
+  "hasPower": false,
+  "hasLiquids": true,
+  "liquidCapacity": 40,
+  "consumes": {
+    "coolant": {
+      "amount": 0.13
+    }
+  },
+  "minRange": 68,
+  "targetAir": false,
+  "shoot": {
+    "type": "ShootPattern",
+    "shots": 2,
+    "shotDelay": 9
+  },
+  "ammoTypes": {
+    "plate": {
+      "type": "ArtilleryBulletType",
+      "speed": 4,
+      "lifetime": 74,
+      "splashDamage": 132,
+      "splashDamageRadius": 37,
+      "hitEffect": "blastExplosion",
+      "despawnEffect": "blastExplosion",
+      "width": 16,
+      "height": 16,
+      "trailLength": 12,
+      "trailWidth": 2.8
+    },
+    "cermet": {
+      "type": "ArtilleryBulletType",
+      "speed": 4,
+      "lifetime": 74,
+      "splashDamage": 247,
+      "splashDamageRadius": 46,
+      "hitEffect": "blastExplosion",
+      "despawnEffect": "blastExplosion",
+      "width": 16,
+      "height": 16,
+      "trailLength": 12,
+      "trailWidth": 2.8
+    }
+  },
+  "maxAmmo": 45
+}

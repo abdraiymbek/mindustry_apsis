@@ -1,0 +1,20 @@
+{
+  "name": "Iron barricade",
+  "type": "Wall",
+  "category": "defense",
+  "size": 1,
+  "requirements": [
+    "iron-sand/5"
+  ],
+  "description": "Cheap, repairable cover for the first lines.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-anchorage",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "health": 420
+}

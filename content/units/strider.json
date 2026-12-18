@@ -1,0 +1,64 @@
+{
+  "name": "Strider",
+  "description": "Affordable line walker. Screen the slower siege teams.",
+  "type": "mech",
+  "flying": false,
+  "speed": 0.78,
+  "health": 670,
+  "armor": 4,
+  "hitSize": 11,
+  "rotateSpeed": 5,
+  "engineSize": 0,
+  "engineOffset": 5.0600000000000005,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "strider-gun",
+      "x": 2.86,
+      "y": 0,
+      "shootY": 4.62,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 27,
+      "recoil": 1.4,
+      "shootSound": "shootDuo",
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 24,
+        "speed": 5,
+        "lifetime": 30,
+        "width": 7,
+        "height": 12,
+        "frontColor": "fff9df",
+        "backColor": "ffb273"
+      }
+    }
+  ],
+  "requirements": {
+    "block": "works",
+    "time": 900,
+    "requirements": [
+      "plate/32",
+      "wafer/14"
+    ]
+  },
+  "research": {
+    "parent": "apsis-works",
+    "planet": "meridian",
+    "requirements": [
+      "plate/128",
+      "wafer/56"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  }
+}

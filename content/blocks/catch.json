@@ -1,0 +1,34 @@
+{
+  "name": "Recovery pad",
+  "type": "LandingPad",
+  "category": "effect",
+  "size": 3,
+  "requirements": [
+    "plate/80",
+    "wafer/50"
+  ],
+  "description": "Select an incoming item and supply 120 water per landing. Run a belt from the edge to storage or a factory.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-sling",
+    "planet": "meridian",
+    "requirements": [
+      "plate/240",
+      "wafer/150"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "buildVisibility": "campaignOnly",
+  "itemCapacity": 100,
+  "liquidCapacity": 400,
+  "consumeLiquidAmount": 120,
+  "cooldownTime": 180
+}

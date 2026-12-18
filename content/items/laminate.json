@@ -1,0 +1,10 @@
+{
+  "name": "Carbon laminate",
+  "description": "High stiffness airframe skin with a cermet heat shield.",
+  "color": "c6ae7d",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

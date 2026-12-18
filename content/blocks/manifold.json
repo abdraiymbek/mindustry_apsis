@@ -1,0 +1,20 @@
+{
+  "name": "Manifold",
+  "type": "LiquidRouter",
+  "category": "liquid",
+  "size": 1,
+  "requirements": [
+    "iron-sand/3"
+  ],
+  "description": "Distributes water to adjacent pipes and blocks.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-main",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "liquidCapacity": 50
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Rutile",
+  "description": "Titanium feedstock. The rotary drill can cut it.",
+  "color": "6eaffe",
+  "hardness": 3,
+  "cost": 1,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

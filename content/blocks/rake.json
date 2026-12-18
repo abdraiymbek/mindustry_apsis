@@ -1,0 +1,76 @@
+{
+  "name": "Rake",
+  "type": "ItemTurret",
+  "category": "turret",
+  "size": 3,
+  "requirements": [
+    "laminate/67",
+    "cermet/85"
+  ],
+  "description": "Five kinetic darts sweep a breach. Angle down the road for penetrating fire.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-breakwater",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/201",
+      "cermet/255"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "dead-reckoning"
+      }
+    ]
+  },
+  "range": 182,
+  "reload": 36,
+  "rotateSpeed": 4,
+  "health": 2430,
+  "shootSound": "shootSalvo",
+  "hasPower": false,
+  "hasLiquids": true,
+  "liquidCapacity": 40,
+  "consumes": {
+    "coolant": {
+      "amount": 0.13
+    }
+  },
+  "shoot": {
+    "type": "ShootSpread",
+    "shots": 5,
+    "spread": 5
+  },
+  "ammoTypes": {
+    "plate": {
+      "type": "BasicBulletType",
+      "damage": 51,
+      "speed": 7,
+      "lifetime": 28,
+      "width": 7,
+      "height": 12,
+      "frontColor": "fff9df",
+      "backColor": "ffb273",
+      "pierce": true,
+      "pierceCap": 3,
+      "ammoMultiplier": 6
+    },
+    "laminate": {
+      "type": "BasicBulletType",
+      "damage": 94,
+      "speed": 7,
+      "lifetime": 28,
+      "width": 7,
+      "height": 12,
+      "frontColor": "fff9df",
+      "backColor": "ffb273",
+      "pierce": true,
+      "pierceCap": 5,
+      "ammoMultiplier": 8
+    }
+  },
+  "maxAmmo": 45
+}

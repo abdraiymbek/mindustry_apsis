@@ -1,0 +1,19 @@
+{
+  "name": "Filter",
+  "type": "Sorter",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "iron-sand/4"
+  ],
+  "description": "The selected item passes straight through. All others turn sideways.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-fork",
+    "planet": "meridian",
+    "requirements": []
+  }
+}

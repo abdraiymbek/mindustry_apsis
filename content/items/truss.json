@@ -1,0 +1,10 @@
+{
+  "name": "Orbital truss",
+  "description": "Prefabricated beam with attitude control and magnetic latches for orbital assembly.",
+  "color": "fff2c4",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

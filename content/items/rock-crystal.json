@@ -1,0 +1,10 @@
+{
+  "name": "Quartz",
+  "description": "High purity silica for electronics and solar cells.",
+  "color": "d8eeff",
+  "hardness": 1,
+  "cost": 1,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

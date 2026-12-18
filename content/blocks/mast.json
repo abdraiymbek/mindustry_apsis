@@ -1,0 +1,25 @@
+{
+  "name": "Transmission mast",
+  "type": "PowerNode",
+  "category": "power",
+  "size": 2,
+  "requirements": [
+    "plate/22",
+    "wafer/12"
+  ],
+  "description": "Span terrain and leave the factory floor open.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-tower",
+    "planet": "meridian",
+    "requirements": [
+      "plate/66",
+      "wafer/36"
+    ]
+  },
+  "maxNodes": 20,
+  "laserRange": 30
+}

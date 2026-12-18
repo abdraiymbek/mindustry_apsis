@@ -1,0 +1,10 @@
+{
+  "name": "Rolled steel",
+  "description": "Structural stock and kinetic penetrators.",
+  "color": "b3c4cd",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

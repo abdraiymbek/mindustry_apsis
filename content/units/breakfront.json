@@ -1,0 +1,76 @@
+{
+  "name": "Breakfront",
+  "description": "A shielded line breaker. Keep lighter units under its moving field.",
+  "type": "mech",
+  "flying": false,
+  "speed": 0.49,
+  "health": 5200,
+  "armor": 13,
+  "hitSize": 23,
+  "rotateSpeed": 2.6,
+  "engineSize": 0,
+  "engineOffset": 10.58,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "breakfront-gun",
+      "x": 5.98,
+      "y": 0,
+      "shootY": 9.66,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 94,
+      "recoil": 1.4,
+      "shootSound": "shootLancer",
+      "bullet": {
+        "type": "LaserBulletType",
+        "length": 216,
+        "damage": 215,
+        "width": 17,
+        "colors": [
+          "4e93d280",
+          "7cf2e2",
+          "ffffff"
+        ]
+      }
+    }
+  ],
+  "requirements": {
+    "block": "heavy-yard",
+    "time": 3840,
+    "requirements": [
+      "laminate/110",
+      "coilpack/58",
+      "cermet/110"
+    ]
+  },
+  "research": {
+    "parent": "apsis-heavy-yard",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/440",
+      "coilpack/232",
+      "cermet/440"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "abilities": [
+    {
+      "type": "ForceFieldAbility",
+      "radius": 62,
+      "regen": 2.6,
+      "max": 1350,
+      "cooldown": 480
+    }
+  ]
+}

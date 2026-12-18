@@ -1,0 +1,57 @@
+{
+  "name": "Plasma wafer line",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 4,
+  "requirements": [
+    "coilpack/90",
+    "cermet/90"
+  ],
+  "description": "Electrolytic silicon refining eliminates the last carbon belt from your solar field.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-fab",
+    "planet": "meridian",
+    "requirements": [
+      "coilpack/270",
+      "cermet/270"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "craftTime": 100,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": true,
+  "consumes": {
+    "power": 12,
+    "items": [
+      "rock-crystal/6"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.18
+    }
+  },
+  "outputItem": "wafer/5",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "74f7ee"
+      }
+    ]
+  }
+}

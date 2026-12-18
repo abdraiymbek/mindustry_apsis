@@ -1,0 +1,8 @@
+{
+  "type": "Floor",
+  "name": "Blue slate",
+  "variants": 5,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

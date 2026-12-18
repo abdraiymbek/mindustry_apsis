@@ -1,0 +1,27 @@
+{
+  "name": "Carbon turbine",
+  "type": "ConsumeGenerator",
+  "category": "power",
+  "size": 2,
+  "requirements": [
+    "iron-sand/20"
+  ],
+  "description": "Burns one anthracite every three seconds. Enough power for several furnaces.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-tower",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "hasItems": true,
+  "itemDuration": 180,
+  "powerProduction": 4,
+  "consumes": {
+    "items": [
+      "hardcoal/1"
+    ]
+  }
+}

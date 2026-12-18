@@ -1,0 +1,31 @@
+{
+  "name": "Induction wall",
+  "type": "Wall",
+  "category": "defense",
+  "size": 2,
+  "requirements": [
+    "laminate/18",
+    "coilpack/12"
+  ],
+  "description": "A magnetic skin can deflect light projectiles.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-ablator",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/54",
+      "coilpack/36"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "health": 5500,
+  "chanceDeflect": 42
+}

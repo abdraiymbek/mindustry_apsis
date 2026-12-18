@@ -1,0 +1,47 @@
+{
+  "name": "Caisson drill",
+  "type": "Drill",
+  "category": "production",
+  "size": 4,
+  "requirements": [
+    "cermet/65",
+    "laminate/30",
+    "wafer/40"
+  ],
+  "description": "Mines exposed ground deposits. Connect water for a speed boost.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-rotary",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/195",
+      "laminate/90",
+      "wafer/120"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "crosswind"
+      }
+    ]
+  },
+  "tier": 5,
+  "drillTime": 94,
+  "hardnessDrillMultiplier": 24,
+  "itemCapacity": 32,
+  "liquidBoostIntensity": 1.55,
+  "consumes": {
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.16,
+      "optional": true,
+      "booster": true
+    },
+    "power": 4.5
+  },
+  "hasPower": true,
+  "drawRim": true
+}

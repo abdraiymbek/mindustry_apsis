@@ -1,0 +1,11 @@
+{
+  "name": "Anthracite",
+  "description": "Dense carbon for turbine fuel, steel and wafer furnaces.",
+  "color": "878496",
+  "hardness": 1,
+  "cost": 1,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "flammability": 0.82
+}

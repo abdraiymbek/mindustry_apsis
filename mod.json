@@ -1,0 +1,9 @@
+{
+  "name": "apsis",
+  "displayName": "Apsis",
+  "version": "1.0.0",
+  "author": "abdraiymbek",
+  "minGameVersion": "160.8",
+  "iosCompatible": true,
+  "description": "Build a launch economy on a tidally locked world. Twelve sectors, surface mining, orbital freight and autonomous strike wings. Start at First Light."
+}

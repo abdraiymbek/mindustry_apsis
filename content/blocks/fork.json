@@ -1,0 +1,19 @@
+{
+  "name": "Divider",
+  "type": "Router",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "iron-sand/3"
+  ],
+  "description": "Splits a belt between open neighbors.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-line",
+    "planet": "meridian",
+    "requirements": []
+  }
+}

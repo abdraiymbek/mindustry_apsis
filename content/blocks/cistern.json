@@ -1,0 +1,22 @@
+{
+  "name": "Cistern",
+  "type": "LiquidRouter",
+  "category": "liquid",
+  "size": 3,
+  "requirements": [
+    "plate/46"
+  ],
+  "description": "Stores cooling water. Leave a reserve at receiving pads and reactors.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-manifold",
+    "planet": "meridian",
+    "requirements": [
+      "plate/138"
+    ]
+  },
+  "liquidCapacity": 2200
+}

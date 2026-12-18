@@ -1,0 +1,27 @@
+{
+  "name": "07  Far Side",
+  "planet": "meridian",
+  "sector": 3,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "Two relay forts sit in permanent shadow. Start with turbines or import fuel. Cut an outer battery and walk siege guns up behind the ridge. The iridium beds will supply your coil winders.",
+  "research": {
+    "parent": "apsis-dead-reckoning",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/160"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "dead-reckoning"
+      }
+    ]
+  },
+  "difficulty": 7,
+  "captureWave": 0,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.4
+}

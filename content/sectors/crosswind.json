@@ -1,0 +1,28 @@
+{
+  "name": "04  Crosswind",
+  "planet": "meridian",
+  "sector": 13,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "Two approaches. Bombers cross the saddle while armor follows the roads. Commission the walker works here and train a screening force. Build a freight route before the first offensive.",
+  "research": {
+    "parent": "apsis-blue-cut",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/160",
+      "wafer/220"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "blue-cut"
+      }
+    ]
+  },
+  "difficulty": 4,
+  "captureWave": 30,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.7
+}

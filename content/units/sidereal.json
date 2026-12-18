@@ -1,0 +1,80 @@
+{
+  "name": "Sidereal",
+  "description": "Orbital fire support. Long-range railguns and a repair field sustain a whole strike group.",
+  "type": "flying",
+  "flying": true,
+  "speed": 1.08,
+  "health": 9800,
+  "armor": 16,
+  "hitSize": 38,
+  "rotateSpeed": 2.6,
+  "engineSize": 6.84,
+  "engineOffset": 17.48,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "sidereal-gun",
+      "x": 9.88,
+      "y": 0,
+      "shootY": 15.959999999999999,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 101,
+      "recoil": 1.4,
+      "shootSound": "shootForeshadow",
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 620,
+        "speed": 12,
+        "lifetime": 33,
+        "width": 7,
+        "height": 12,
+        "frontColor": "fff9df",
+        "backColor": "ffb273",
+        "pierce": true,
+        "pierceCap": 3,
+        "pierceBuilding": true,
+        "trailLength": 22,
+        "trailWidth": 4,
+        "trailColor": "6bdbef"
+      }
+    }
+  ],
+  "requirements": {
+    "block": "slipway",
+    "time": 6300,
+    "requirements": [
+      "truss/72",
+      "optic/80",
+      "coilpack/95"
+    ]
+  },
+  "research": {
+    "parent": "apsis-slipway",
+    "planet": "meridian",
+    "requirements": [
+      "truss/288",
+      "optic/320",
+      "coilpack/380"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "long-baseline"
+      }
+    ]
+  },
+  "abilities": [
+    {
+      "type": "RepairFieldAbility",
+      "amount": 280,
+      "reload": 155,
+      "range": 130
+    }
+  ]
+}

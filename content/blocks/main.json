@@ -1,0 +1,23 @@
+{
+  "name": "Water main",
+  "type": "Conduit",
+  "category": "liquid",
+  "size": 1,
+  "requirements": [
+    "iron-sand/1"
+  ],
+  "description": "Delivers water to machinery.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-siphon",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "liquidCapacity": 24,
+  "liquidPressure": 1.2,
+  "junctionReplacement": "pipe-cross",
+  "bridgeReplacement": "aqueduct"
+}

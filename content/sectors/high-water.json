@@ -1,0 +1,28 @@
+{
+  "name": "09  High Water",
+  "planet": "meridian",
+  "sector": 4,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "The landing delta has room for an aerospace yard but little iridium. Bring coils from Far Side or secure the exposed northern seam. Watch the water for low flying raiders.",
+  "research": {
+    "parent": "apsis-ignition",
+    "planet": "meridian",
+    "requirements": [
+      "optic/150",
+      "coilpack/180"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "ignition"
+      }
+    ]
+  },
+  "difficulty": 9,
+  "captureWave": 35,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.4
+}

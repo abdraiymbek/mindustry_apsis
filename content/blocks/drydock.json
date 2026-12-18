@@ -1,0 +1,35 @@
+{
+  "name": "Drydock",
+  "type": "CoreBlock",
+  "category": "effect",
+  "size": 5,
+  "requirements": [
+    "plate/1700",
+    "cermet/900",
+    "wafer/1100"
+  ],
+  "description": "Upgrade the landing core to support larger squadrons and store freight.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-anchorage",
+    "planet": "meridian",
+    "requirements": [
+      "plate/5100",
+      "cermet/2700",
+      "wafer/3300"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "crosswind"
+      }
+    ]
+  },
+  "health": 9800,
+  "itemCapacity": 13000,
+  "unitCapModifier": 30,
+  "unitType": "pilot"
+}

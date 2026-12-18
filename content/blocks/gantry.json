@@ -1,0 +1,61 @@
+{
+  "name": "Orbital assembly hall",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 6,
+  "requirements": [
+    "optic/155",
+    "laminate/220",
+    "coilpack/130"
+  ],
+  "description": "Tests magnetic joints under load. Send trusses to the core for the last two launches and the orbital array.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-stepper",
+    "planet": "meridian",
+    "requirements": [
+      "optic/465",
+      "laminate/660",
+      "coilpack/390"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "high-water"
+      }
+    ]
+  },
+  "craftTime": 200,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": true,
+  "consumes": {
+    "power": 26,
+    "items": [
+      "laminate/3",
+      "coilpack/2",
+      "optic/1"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.22
+    }
+  },
+  "outputItem": "truss/2",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "74f7ee"
+      }
+    ]
+  }
+}

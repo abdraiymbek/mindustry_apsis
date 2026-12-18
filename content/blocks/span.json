@@ -1,0 +1,22 @@
+{
+  "name": "Belt bridge",
+  "type": "BufferedItemBridge",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "iron-sand/6"
+  ],
+  "description": "Carries goods over six tiles of other lines or terrain.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-crossing",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "range": 6,
+  "speed": 18,
+  "bufferCapacity": 30
+}

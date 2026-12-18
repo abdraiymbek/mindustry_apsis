@@ -1,0 +1,37 @@
+{
+  "name": "Needle",
+  "type": "PointDefenseTurret",
+  "category": "turret",
+  "size": 2,
+  "requirements": [
+    "wafer/55",
+    "laminate/34"
+  ],
+  "description": "Intercepts missiles and shells in flight. Overlap two fields above the power plant.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-kestrel",
+    "planet": "meridian",
+    "requirements": [
+      "wafer/165",
+      "laminate/102"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "crosswind"
+      }
+    ]
+  },
+  "range": 157,
+  "bulletDamage": 115,
+  "reload": 7,
+  "color": "94f7ed",
+  "consumes": {
+    "power": 2.8
+  },
+  "hasPower": true
+}

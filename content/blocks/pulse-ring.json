@@ -1,0 +1,48 @@
+{
+  "name": "Pulse ring",
+  "type": "ImpactReactor",
+  "category": "power",
+  "size": 6,
+  "requirements": [
+    "cermet/380",
+    "coilpack/170",
+    "laminate/240"
+  ],
+  "description": "Supply 1,500 grid power, 30 water per second and a capsule every six seconds. Give the isotope plant its own grid. Net output at full power is 13,500 per second.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-bank",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/1140",
+      "coilpack/510",
+      "laminate/720"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "powerProduction": 250,
+  "itemDuration": 360,
+  "warmupSpeed": 0.0022,
+  "hasItems": true,
+  "itemCapacity": 25,
+  "liquidCapacity": 320,
+  "consumes": {
+    "power": 25,
+    "items": [
+      "pellet/1"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.5
+    }
+  },
+  "explosionRadius": 17
+}

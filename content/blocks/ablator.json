@@ -1,0 +1,31 @@
+{
+  "name": "Ablative wall",
+  "type": "Wall",
+  "category": "defense",
+  "size": 2,
+  "requirements": [
+    "plate/20",
+    "cermet/12"
+  ],
+  "description": "Ceramic tiles absorb beams and blunt heavy fire.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-parapet",
+    "planet": "meridian",
+    "requirements": [
+      "plate/60",
+      "cermet/36"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "health": 3700,
+  "absorbLasers": true
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Flywheel bank",
+  "type": "Battery",
+  "category": "power",
+  "size": 2,
+  "requirements": [
+    "plate/26",
+    "wafer/14"
+  ],
+  "description": "Bridges peak loads and helps bring reactors to ignition.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-tower",
+    "planet": "meridian",
+    "requirements": [
+      "plate/78",
+      "wafer/42"
+    ]
+  },
+  "consumes": {
+    "powerBuffered": 38000
+  }
+}

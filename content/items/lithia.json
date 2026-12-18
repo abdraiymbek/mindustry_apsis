@@ -1,0 +1,10 @@
+{
+  "name": "Lithium salts",
+  "description": "Source of lithium for the tritium breeding blankets in fusion capsules.",
+  "color": "efa1c4",
+  "hardness": 4,
+  "cost": 1,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

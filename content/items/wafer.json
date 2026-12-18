@@ -1,0 +1,10 @@
+{
+  "name": "Logic wafer",
+  "description": "Silicon circuits for control surfaces and guidance.",
+  "color": "6fe2c6",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

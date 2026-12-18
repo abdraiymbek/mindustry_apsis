@@ -1,0 +1,35 @@
+{
+  "name": "Heavy yard",
+  "type": "UnitFactory",
+  "category": "units",
+  "size": 5,
+  "requirements": [
+    "laminate/175",
+    "coilpack/100",
+    "cermet/140"
+  ],
+  "description": "Choose a chassis, feed the listed materials and keep the launch side clear. Tap to set a rally point.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-works",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/525",
+      "coilpack/300",
+      "cermet/420"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "consumes": {
+    "power": 11
+  },
+  "hasPower": true
+}

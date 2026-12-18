@@ -1,0 +1,45 @@
+{
+  "name": "Rotary drill",
+  "type": "Drill",
+  "category": "production",
+  "size": 3,
+  "requirements": [
+    "plate/45",
+    "wafer/32"
+  ],
+  "description": "Mines exposed ground deposits. Connect water for a speed boost.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-auger",
+    "planet": "meridian",
+    "requirements": [
+      "plate/135",
+      "wafer/96"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "tier": 3,
+  "drillTime": 125,
+  "hardnessDrillMultiplier": 24,
+  "itemCapacity": 24,
+  "liquidBoostIntensity": 1.55,
+  "consumes": {
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.12,
+      "optional": true,
+      "booster": true
+    },
+    "power": 1.6
+  },
+  "hasPower": true,
+  "drawRim": true
+}

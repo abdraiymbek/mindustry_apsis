@@ -1,0 +1,32 @@
+{
+  "name": "Tracking array",
+  "type": "SolarGenerator",
+  "category": "power",
+  "size": 4,
+  "requirements": [
+    "cermet/64",
+    "wafer/85",
+    "laminate/35"
+  ],
+  "description": "A two-axis array. At Sunward Shelf each one delivers 864 power per second.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-pv",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/192",
+      "wafer/255",
+      "laminate/105"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "crosswind"
+      }
+    ]
+  },
+  "powerProduction": 8
+}

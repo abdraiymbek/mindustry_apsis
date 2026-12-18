@@ -1,0 +1,55 @@
+{
+  "name": "Prism",
+  "type": "PowerTurret",
+  "category": "turret",
+  "size": 2,
+  "requirements": [
+    "plate/45",
+    "wafer/26"
+  ],
+  "description": "Cuts a line through ground formations. Keep a reserve in the flywheels.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-rivet",
+    "planet": "meridian",
+    "requirements": [
+      "plate/135",
+      "wafer/78"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "first-light"
+      }
+    ]
+  },
+  "range": 154,
+  "reload": 73,
+  "rotateSpeed": 7,
+  "health": 1080,
+  "shootSound": "shootLancer",
+  "hasPower": true,
+  "hasLiquids": true,
+  "liquidCapacity": 40,
+  "consumes": {
+    "coolant": {
+      "amount": 0.13
+    },
+    "power": 3
+  },
+  "targetAir": false,
+  "shootType": {
+    "type": "LaserBulletType",
+    "length": 162,
+    "damage": 148,
+    "width": 17,
+    "colors": [
+      "4e93d280",
+      "7cf2e2",
+      "ffffff"
+    ]
+  }
+}
