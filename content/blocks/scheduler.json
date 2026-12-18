@@ -1,0 +1,36 @@
+{
+  "name": "Dispatch computer",
+  "type": "OverdriveProjector",
+  "category": "effect",
+  "size": 3,
+  "requirements": [
+    "optic/65",
+    "cermet/80"
+  ],
+  "description": "Coordinates nearby machines for 45% extra speed. Check power headroom before switching on.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-stepper",
+    "planet": "meridian",
+    "requirements": [
+      "optic/195",
+      "cermet/240"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "ignition"
+      }
+    ]
+  },
+  "speedBoost": 1.45,
+  "range": 90,
+  "hasBoost": false,
+  "consumes": {
+    "power": 9
+  },
+  "hasPower": true
+}

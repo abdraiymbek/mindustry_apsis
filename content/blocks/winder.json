@@ -1,0 +1,61 @@
+{
+  "name": "Coil winder",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 3,
+  "requirements": [
+    "laminate/48",
+    "wafer/65",
+    "cermet/55"
+  ],
+  "description": "Bonds iridium contacts to magnetic windings under water cooling.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-loom",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/144",
+      "wafer/195",
+      "cermet/165"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "dead-reckoning"
+      }
+    ]
+  },
+  "craftTime": 130,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": true,
+  "consumes": {
+    "power": 4,
+    "items": [
+      "osmir/2",
+      "plate/2",
+      "wafer/1"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.12
+    }
+  },
+  "outputItem": "coilpack/3",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "74f7ee"
+      }
+    ]
+  }
+}

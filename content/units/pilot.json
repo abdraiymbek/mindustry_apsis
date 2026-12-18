@@ -1,0 +1,50 @@
+{
+  "name": "Skiff",
+  "description": "Core drone. Mines starter ores and builds structures.",
+  "type": "flying",
+  "flying": true,
+  "speed": 3.4,
+  "health": 310,
+  "armor": 1,
+  "hitSize": 9,
+  "rotateSpeed": 5,
+  "engineSize": 1.6199999999999999,
+  "engineOffset": 4.140000000000001,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "pilot-gun",
+      "x": 2.34,
+      "y": 0,
+      "shootY": 3.78,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 26,
+      "recoil": 1.4,
+      "shootSound": "shootDuo",
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 7,
+        "speed": 4,
+        "lifetime": 23,
+        "width": 7,
+        "height": 12,
+        "frontColor": "fff9df",
+        "backColor": "ffb273",
+        "buildingDamageMultiplier": 0.08
+      }
+    }
+  ],
+  "alwaysUnlocked": true,
+  "mineTier": 2,
+  "mineSpeed": 7,
+  "buildSpeed": 1.6,
+  "itemCapacity": 65,
+  "isEnemy": false,
+  "coreUnitDock": true
+}

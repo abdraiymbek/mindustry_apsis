@@ -1,0 +1,49 @@
+{
+  "name": "Tender",
+  "description": "Automatically mines the least stocked launch metal. Switch to Assist or Rebuild when your perimeter needs attention.",
+  "type": "flying",
+  "flying": true,
+  "health": 360,
+  "speed": 2.65,
+  "hitSize": 10,
+  "engineOffset": 5,
+  "engineSize": 2,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "mineTier": 2,
+  "mineSpeed": 9,
+  "mineItems": [
+    "copper",
+    "lead"
+  ],
+  "mineWalls": false,
+  "mineFloor": true,
+  "defaultCommand": "mine",
+  "range": 60,
+  "buildSpeed": 1.15,
+  "itemCapacity": 52,
+  "requirements": {
+    "block": "hangar",
+    "time": 960,
+    "requirements": [
+      "plate/28",
+      "wafer/28"
+    ]
+  },
+  "research": {
+    "parent": "apsis-hangar",
+    "planet": "meridian",
+    "requirements": [
+      "plate/95",
+      "wafer/115"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "blue-cut"
+      }
+    ]
+  }
+}

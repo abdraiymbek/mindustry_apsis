@@ -1,0 +1,19 @@
+{
+  "name": "Pipe crossing",
+  "type": "LiquidJunction",
+  "category": "liquid",
+  "size": 1,
+  "requirements": [
+    "iron-sand/4"
+  ],
+  "description": "Carries independent flows across each other.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-main",
+    "planet": "meridian",
+    "requirements": []
+  }
+}

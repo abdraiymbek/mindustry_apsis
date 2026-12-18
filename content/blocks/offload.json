@@ -1,0 +1,24 @@
+{
+  "name": "Extractor",
+  "type": "Unloader",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "plate/8",
+    "wafer/6"
+  ],
+  "description": "Tap to select one item. Pulls it from a core, hold or machine. Leave room for an output belt.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-hold",
+    "planet": "meridian",
+    "requirements": [
+      "plate/24",
+      "wafer/18"
+    ]
+  },
+  "speed": 5
+}

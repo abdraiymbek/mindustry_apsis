@@ -1,0 +1,20 @@
+{
+  "name": "01  First Light",
+  "planet": "meridian",
+  "sector": 0,
+  "alwaysUnlocked": true,
+  "showHidden": true,
+  "description": "The old launch range is still transmitting. Hold the northern pass. Feed iron sand to Rivets and send a second line to the core. Stock 1,000 copper and 800 lead here for each future launch.",
+  "research": {
+    "parent": "apsis-anchorage",
+    "planet": "meridian",
+    "requirements": [],
+    "objectives": []
+  },
+  "difficulty": 1,
+  "captureWave": 17,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.7
+}

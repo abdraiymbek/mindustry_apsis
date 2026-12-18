@@ -1,0 +1,32 @@
+{
+  "name": "08  Ignition Basin",
+  "planet": "meridian",
+  "sector": 15,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "The two freight branches meet here. Start a pulse ring before the armored column arrives. Keep isotope production on an independent grid so a single brownout cannot stall the whole basin.",
+  "research": {
+    "parent": "apsis-salt-mirror",
+    "planet": "meridian",
+    "requirements": [
+      "coilpack/200",
+      "pellet/140"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "salt-mirror"
+      },
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "difficulty": 8,
+  "captureWave": 36,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.4
+}

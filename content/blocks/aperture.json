@@ -1,0 +1,38 @@
+{
+  "name": "Orbital timing array",
+  "type": "OverdriveProjector",
+  "category": "effect",
+  "size": 7,
+  "requirements": [
+    "truss/420",
+    "optic/260",
+    "coilpack/330"
+  ],
+  "description": "Synchronizes a 62-tile-wide district at double speed. Budget 3,600 power per second plus the extra machine load. Build one in a captured sector and feed the frontier.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-scheduler",
+    "planet": "meridian",
+    "requirements": [
+      "truss/1260",
+      "optic/780",
+      "coilpack/990"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "long-baseline"
+      }
+    ]
+  },
+  "range": 248,
+  "speedBoost": 2,
+  "hasBoost": false,
+  "consumes": {
+    "power": 60
+  },
+  "hasPower": true
+}

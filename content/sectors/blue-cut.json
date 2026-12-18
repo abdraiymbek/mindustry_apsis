@@ -1,0 +1,27 @@
+{
+  "name": "03  Blue Cut",
+  "planet": "meridian",
+  "sector": 1,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "Rutile lies across the river. Protect the crossings and leave room for pumped water. Ship the first cermet back to the Shelf to fit its flight hardware.",
+  "research": {
+    "parent": "apsis-sunward",
+    "planet": "meridian",
+    "requirements": [
+      "wafer/140"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "difficulty": 3,
+  "captureWave": 26,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.7
+}

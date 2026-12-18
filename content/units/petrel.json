@@ -1,0 +1,77 @@
+{
+  "name": "Petrel",
+  "description": "Escort aircraft. A repair field restores nearby units. Can also assist construction.",
+  "type": "flying",
+  "flying": true,
+  "speed": 2.1,
+  "health": 1190,
+  "armor": 5,
+  "hitSize": 16,
+  "rotateSpeed": 5,
+  "engineSize": 2.88,
+  "engineOffset": 7.36,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "petrel-gun",
+      "x": 4.16,
+      "y": 0,
+      "shootY": 6.72,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 29,
+      "recoil": 1.4,
+      "shootSound": "shootDuo",
+      "bullet": {
+        "type": "BasicBulletType",
+        "damage": 25,
+        "speed": 5,
+        "lifetime": 35,
+        "width": 7,
+        "height": 12,
+        "frontColor": "fff9df",
+        "backColor": "ffb273",
+        "healPercent": 4,
+        "collidesTeam": true
+      }
+    }
+  ],
+  "requirements": {
+    "block": "hangar",
+    "time": 2160,
+    "requirements": [
+      "laminate/35",
+      "wafer/35",
+      "cermet/24"
+    ]
+  },
+  "research": {
+    "parent": "apsis-hangar",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/140",
+      "wafer/140",
+      "cermet/96"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "crosswind"
+      }
+    ]
+  },
+  "buildSpeed": 1.5,
+  "abilities": [
+    {
+      "type": "RepairFieldAbility",
+      "amount": 95,
+      "reload": 160,
+      "range": 95
+    }
+  ]
+}

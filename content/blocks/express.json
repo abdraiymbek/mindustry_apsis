@@ -1,0 +1,33 @@
+{
+  "name": "Express belt",
+  "type": "Conveyor",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "plate/1",
+    "wafer/1"
+  ],
+  "description": "Moves solids. Drag across another belt for a crossing or over a gap for a bridge.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-line",
+    "planet": "meridian",
+    "requirements": [
+      "plate/95",
+      "wafer/85"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "speed": 0.13,
+  "displayedSpeed": 18.2,
+  "junctionReplacement": "crossing",
+  "bridgeReplacement": "span"
+}

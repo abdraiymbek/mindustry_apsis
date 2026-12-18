@@ -1,0 +1,10 @@
+{
+  "name": "Iron sand",
+  "description": "Fine magnetite grains. Feed them directly into a Rivet or reduce them to steel.",
+  "color": "ed856b",
+  "hardness": 1,
+  "cost": 1,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

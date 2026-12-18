@@ -1,0 +1,10 @@
+{
+  "name": "Fusion capsule",
+  "description": "A deuterium charge with a lithium breeding jacket. Keep the pulse ring supplied.",
+  "color": "ffb180",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

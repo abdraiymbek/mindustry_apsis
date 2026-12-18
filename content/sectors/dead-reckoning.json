@@ -1,0 +1,28 @@
+{
+  "name": "05  Dead Reckoning",
+  "planet": "meridian",
+  "sector": 2,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "First offensive. A single command core controls the airstrip. Its perimeter guns leave a gap on the east flank. Lead with walkers or use a wing of interceptors to cut the power.",
+  "research": {
+    "parent": "apsis-crosswind",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/220",
+      "plate/350"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "crosswind"
+      }
+    ]
+  },
+  "difficulty": 5,
+  "captureWave": 0,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.7
+}

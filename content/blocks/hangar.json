@@ -1,0 +1,35 @@
+{
+  "name": "Flight line",
+  "type": "UnitFactory",
+  "category": "units",
+  "size": 4,
+  "requirements": [
+    "cermet/95",
+    "wafer/110",
+    "plate/110"
+  ],
+  "description": "Choose a chassis, feed the listed materials and keep the launch side clear. Tap to set a rally point.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-works",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/285",
+      "wafer/330",
+      "plate/330"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "blue-cut"
+      }
+    ]
+  },
+  "consumes": {
+    "power": 5
+  },
+  "hasPower": true
+}

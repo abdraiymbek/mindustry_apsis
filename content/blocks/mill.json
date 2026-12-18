@@ -1,0 +1,44 @@
+{
+  "name": "Reduction mill",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 2,
+  "requirements": [
+    "iron-sand/38"
+  ],
+  "description": "Rolls steel for construction and penetrator ammunition.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-burner",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "craftTime": 90,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": false,
+  "consumes": {
+    "power": 1,
+    "items": [
+      "iron-sand/3",
+      "hardcoal/1"
+    ]
+  },
+  "outputItem": "plate/3",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "ffc277"
+      }
+    ]
+  }
+}

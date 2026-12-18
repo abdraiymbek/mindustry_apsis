@@ -1,0 +1,28 @@
+{
+  "name": "10  Long Baseline",
+  "planet": "meridian",
+  "sector": 16,
+  "alwaysUnlocked": false,
+  "showHidden": false,
+  "description": "Three tracking stations guard the backbone. Stage the attack from the middle shelf. Send a strike wing over the ridges and keep your bombardment walkers behind cover.",
+  "research": {
+    "parent": "apsis-high-water",
+    "planet": "meridian",
+    "requirements": [
+      "optic/260",
+      "laminate/400"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "high-water"
+      }
+    ]
+  },
+  "difficulty": 10,
+  "captureWave": 0,
+  "noLighting": true,
+  "addStartingItems": true,
+  "isLastSector": false,
+  "startWaveTimeMultiplier": 2.4
+}

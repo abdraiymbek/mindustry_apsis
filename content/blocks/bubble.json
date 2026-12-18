@@ -1,0 +1,38 @@
+{
+  "name": "Field screen",
+  "type": "ForceProjector",
+  "category": "effect",
+  "size": 3,
+  "requirements": [
+    "coilpack/55",
+    "laminate/50",
+    "wafer/75"
+  ],
+  "description": "Stops incoming rounds. Feed water to dissipate heat.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-patch",
+    "planet": "meridian",
+    "requirements": [
+      "coilpack/165",
+      "laminate/150",
+      "wafer/225"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "shieldHealth": 2400,
+  "radius": 122,
+  "cooldownNormal": 3,
+  "consumes": {
+    "power": 7
+  },
+  "hasPower": true
+}

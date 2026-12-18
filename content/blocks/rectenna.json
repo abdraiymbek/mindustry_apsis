@@ -1,0 +1,53 @@
+{
+  "name": "Orbital rectenna",
+  "type": "ConsumeGenerator",
+  "category": "power",
+  "size": 8,
+  "requirements": [
+    "truss/550",
+    "optic/360",
+    "coilpack/410"
+  ],
+  "description": "Apogee has reopened the launch corridor. Deploy the collector swarm with research, then build receivers anywhere. Each converts an orbital microwave beam to 9,600 power per second, even on Far Side. Supply 54 water per second to cool the rectifier banks.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-aperture",
+    "planet": "meridian",
+    "requirements": [
+      "truss/1800",
+      "optic/1200",
+      "coilpack/950"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "apogee"
+      }
+    ]
+  },
+  "hasLiquids": true,
+  "liquidCapacity": 320,
+  "hasItems": false,
+  "powerProduction": 160,
+  "consumes": {
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.9
+    }
+  },
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "8bf2e5"
+      }
+    ]
+  }
+}

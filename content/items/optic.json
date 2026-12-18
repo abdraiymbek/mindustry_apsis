@@ -1,0 +1,10 @@
+{
+  "name": "Photonic processor",
+  "description": "Optical guidance and real-time industrial scheduling.",
+  "color": "72f5fc",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

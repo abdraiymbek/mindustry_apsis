@@ -1,0 +1,71 @@
+{
+  "name": "Albatross",
+  "description": "Standoff attack aircraft for striking isolated heavy guns.",
+  "type": "flying",
+  "flying": true,
+  "speed": 1.72,
+  "health": 3200,
+  "armor": 8,
+  "hitSize": 24,
+  "rotateSpeed": 2.6,
+  "engineSize": 4.32,
+  "engineOffset": 11.040000000000001,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "albatross-gun",
+      "x": 6.24,
+      "y": 0,
+      "shootY": 10.08,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 46,
+      "recoil": 1.4,
+      "shootSound": "shootMissile",
+      "bullet": {
+        "type": "MissileBulletType",
+        "damage": 112,
+        "splashDamage": 72.8,
+        "splashDamageRadius": 30,
+        "speed": 5,
+        "lifetime": 59,
+        "homingPower": 0.095,
+        "homingRange": 140,
+        "trailLength": 13,
+        "trailWidth": 2,
+        "trailColor": "70e6dc",
+        "hitEffect": "blastExplosion",
+        "despawnEffect": "blastExplosion"
+      }
+    }
+  ],
+  "requirements": {
+    "block": "heavy-yard",
+    "time": 3720,
+    "requirements": [
+      "optic/55",
+      "coilpack/64",
+      "laminate/95"
+    ]
+  },
+  "research": {
+    "parent": "apsis-heavy-yard",
+    "planet": "meridian",
+    "requirements": [
+      "optic/220",
+      "coilpack/256",
+      "laminate/380"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "ignition"
+      }
+    ]
+  }
+}

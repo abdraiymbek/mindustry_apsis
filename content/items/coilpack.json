@@ -1,0 +1,10 @@
+{
+  "name": "Field coil",
+  "description": "Cooled windings with iridium contacts. Used for magnetic confinement and launch rails.",
+  "color": "dc92ff",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

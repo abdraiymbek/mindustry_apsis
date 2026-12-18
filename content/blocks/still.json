@@ -1,0 +1,60 @@
+{
+  "name": "Isotope plant",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 4,
+  "requirements": [
+    "laminate/65",
+    "cermet/90",
+    "wafer/65"
+  ],
+  "description": "Separates heavy hydrogen from water and seals it in a lithium breeding jacket. One plant sustains four pulse rings.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-loom",
+    "planet": "meridian",
+    "requirements": [
+      "laminate/195",
+      "cermet/270",
+      "wafer/195"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "dead-reckoning"
+      }
+    ]
+  },
+  "craftTime": 165,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": true,
+  "consumes": {
+    "power": 6,
+    "items": [
+      "lithia/2",
+      "plate/1"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.3
+    }
+  },
+  "outputItem": "pellet/2",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "74f7ee"
+      }
+    ]
+  }
+}

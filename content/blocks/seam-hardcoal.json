@@ -1,0 +1,9 @@
+{
+  "type": "OreBlock",
+  "itemDrop": "hardcoal",
+  "variants": 3,
+  "wallOre": false,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

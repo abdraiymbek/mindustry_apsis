@@ -1,0 +1,8 @@
+{
+  "type": "Floor",
+  "name": "Landing apron",
+  "variants": 5,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

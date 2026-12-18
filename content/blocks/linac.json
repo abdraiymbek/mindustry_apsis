@@ -1,0 +1,66 @@
+{
+  "name": "Linac",
+  "type": "ItemTurret",
+  "category": "turret",
+  "size": 4,
+  "requirements": [
+    "coilpack/110",
+    "cermet/140",
+    "wafer/140"
+  ],
+  "description": "A linear accelerator. Fires a steel penetrator through a whole column. Stores little energy between shots.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-rake",
+    "planet": "meridian",
+    "requirements": [
+      "coilpack/330",
+      "cermet/420",
+      "wafer/420"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "far-side"
+      }
+    ]
+  },
+  "range": 356,
+  "reload": 145,
+  "rotateSpeed": 4,
+  "health": 4320,
+  "shootSound": "shootForeshadow",
+  "hasPower": true,
+  "hasLiquids": true,
+  "liquidCapacity": 40,
+  "consumes": {
+    "coolant": {
+      "amount": 0.13
+    },
+    "power": 16
+  },
+  "ammoPerShot": 3,
+  "ammoTypes": {
+    "plate": {
+      "type": "BasicBulletType",
+      "damage": 1050,
+      "speed": 18,
+      "lifetime": 21,
+      "width": 7,
+      "height": 12,
+      "frontColor": "fff9df",
+      "backColor": "ffb273",
+      "pierce": true,
+      "pierceCap": 7,
+      "pierceBuilding": true,
+      "trailLength": 14,
+      "trailWidth": 4,
+      "trailColor": "83dff7",
+      "ammoMultiplier": 1
+    }
+  },
+  "maxAmmo": 45
+}

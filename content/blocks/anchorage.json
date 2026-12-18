@@ -1,0 +1,27 @@
+{
+  "name": "Anchorage",
+  "type": "CoreBlock",
+  "category": "effect",
+  "size": 4,
+  "requirements": [
+    "iron-sand/800",
+    "plate/480"
+  ],
+  "description": "Landing core. Keep a reserve of copper and lead for the next launch. Adjacent holds extend storage.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "root": true,
+    "name": "Apsis",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "health": 5400,
+  "itemCapacity": 6500,
+  "unitCapModifier": 16,
+  "unitType": "pilot",
+  "isFirstTier": true,
+  "buildVisibility": "coreZoneOnly"
+}

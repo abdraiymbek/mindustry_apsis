@@ -1,0 +1,22 @@
+{
+  "name": "Aqueduct",
+  "type": "LiquidBridge",
+  "category": "liquid",
+  "size": 1,
+  "requirements": [
+    "iron-sand/7"
+  ],
+  "description": "Crosses a busy factory with up to seven tiles between ends.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-pipe-cross",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "range": 7,
+  "hasPower": false,
+  "liquidCapacity": 55
+}

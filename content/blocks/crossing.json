@@ -1,0 +1,21 @@
+{
+  "name": "Crossing",
+  "type": "Junction",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "iron-sand/3"
+  ],
+  "description": "Cross two independent belts.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-line",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "speed": 12,
+  "capacity": 12
+}

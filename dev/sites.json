@@ -1,0 +1,86 @@
+[
+  {
+    "key": "first-light",
+    "title": "First Light",
+    "waves": 16,
+    "seconds": 75,
+    "sun": 1.0
+  },
+  {
+    "key": "sunward",
+    "title": "Sunward Shelf",
+    "waves": 21,
+    "seconds": 81,
+    "sun": 1.8
+  },
+  {
+    "key": "blue-cut",
+    "title": "Blue Cut",
+    "waves": 25,
+    "seconds": 85,
+    "sun": 0.85
+  },
+  {
+    "key": "crosswind",
+    "title": "Crosswind",
+    "waves": 29,
+    "seconds": 90,
+    "sun": 1.1
+  },
+  {
+    "key": "dead-reckoning",
+    "title": "Dead Reckoning",
+    "waves": 0,
+    "seconds": 130,
+    "sun": 0.8
+  },
+  {
+    "key": "salt-mirror",
+    "title": "Salt Mirror",
+    "waves": 32,
+    "seconds": 94,
+    "sun": 1.45
+  },
+  {
+    "key": "far-side",
+    "title": "Far Side",
+    "waves": 0,
+    "seconds": 120,
+    "sun": 0.38
+  },
+  {
+    "key": "ignition",
+    "title": "Ignition Basin",
+    "waves": 35,
+    "seconds": 90,
+    "sun": 0.6
+  },
+  {
+    "key": "high-water",
+    "title": "High Water",
+    "waves": 34,
+    "seconds": 94,
+    "sun": 1.25
+  },
+  {
+    "key": "long-baseline",
+    "title": "Long Baseline",
+    "waves": 0,
+    "seconds": 115,
+    "sun": 0.95
+  },
+  {
+    "key": "mass-driver",
+    "title": "Mass Driver",
+    "waves": 38,
+    "seconds": 91,
+    "sun": 0.7
+  },
+  {
+    "key": "apogee",
+    "title": "Apogee",
+    "waves": 0,
+    "seconds": 105,
+    "sun": 1.05
+  }
+]

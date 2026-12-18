@@ -1,0 +1,34 @@
+{
+  "name": "Auger",
+  "type": "Drill",
+  "category": "production",
+  "size": 2,
+  "requirements": [
+    "iron-sand/10"
+  ],
+  "description": "Mines exposed ground deposits. Connect water for a speed boost.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-anchorage",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "tier": 2,
+  "drillTime": 145,
+  "hardnessDrillMultiplier": 24,
+  "itemCapacity": 16,
+  "liquidBoostIntensity": 1.55,
+  "consumes": {
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.08,
+      "optional": true,
+      "booster": true
+    }
+  },
+  "hasPower": false,
+  "drawRim": true
+}

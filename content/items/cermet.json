@@ -1,0 +1,10 @@
+{
+  "name": "Titanium cermet",
+  "description": "Hard ceramic particles in a metal matrix. Used in armor and hot sections.",
+  "color": "669be1",
+  "hardness": 0,
+  "cost": 1.4,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

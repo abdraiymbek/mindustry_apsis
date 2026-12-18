@@ -1,0 +1,24 @@
+{
+  "name": "Freight hold",
+  "type": "StorageBlock",
+  "category": "effect",
+  "size": 2,
+  "requirements": [
+    "plate/48",
+    "iron-sand/90"
+  ],
+  "description": "Connect to the core or use as a buffer for cargo launches.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-dry-sort",
+    "planet": "meridian",
+    "requirements": [
+      "plate/144",
+      "iron-sand/270"
+    ]
+  },
+  "itemCapacity": 1200
+}

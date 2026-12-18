@@ -1,0 +1,69 @@
+{
+  "name": "Kite",
+  "description": "Fast interceptor for raiding exposed grid nodes.",
+  "type": "flying",
+  "flying": true,
+  "speed": 3.1,
+  "health": 420,
+  "armor": 2,
+  "hitSize": 11,
+  "rotateSpeed": 5,
+  "engineSize": 1.98,
+  "engineOffset": 5.0600000000000005,
+  "outlineRadius": 2,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "weapons": [
+    {
+      "name": "kitewing-gun",
+      "x": 2.86,
+      "y": 0,
+      "shootY": 4.62,
+      "mirror": true,
+      "alternate": true,
+      "rotate": true,
+      "rotateSpeed": 6,
+      "reload": 34,
+      "recoil": 1.4,
+      "shootSound": "shootMissile",
+      "bullet": {
+        "type": "MissileBulletType",
+        "damage": 25,
+        "splashDamage": 16.25,
+        "splashDamageRadius": 13,
+        "speed": 5,
+        "lifetime": 37,
+        "homingPower": 0.095,
+        "homingRange": 140,
+        "trailLength": 13,
+        "trailWidth": 2,
+        "trailColor": "70e6dc",
+        "hitEffect": "blastExplosion",
+        "despawnEffect": "blastExplosion"
+      }
+    }
+  ],
+  "requirements": {
+    "block": "hangar",
+    "time": 1260,
+    "requirements": [
+      "wafer/34",
+      "cermet/22"
+    ]
+  },
+  "research": {
+    "parent": "apsis-hangar",
+    "planet": "meridian",
+    "requirements": [
+      "wafer/136",
+      "cermet/88"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "blue-cut"
+      }
+    ]
+  }
+}

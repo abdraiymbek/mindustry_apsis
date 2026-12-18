@@ -1,0 +1,21 @@
+{
+  "name": "Spillway",
+  "type": "OverflowGate",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "plate/3"
+  ],
+  "description": "Feeds the main line first. Place one before a cargo pad to export surplus.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-dry-sort",
+    "planet": "meridian",
+    "requirements": [
+      "plate/28"
+    ]
+  }
+}

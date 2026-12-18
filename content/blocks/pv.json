@@ -1,0 +1,24 @@
+{
+  "name": "Solar raft",
+  "type": "SolarGenerator",
+  "category": "power",
+  "size": 2,
+  "requirements": [
+    "plate/15",
+    "wafer/8"
+  ],
+  "description": "Produces 54 power per second at reference light. Tile a field edge to edge so the panels share power.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-burner",
+    "planet": "meridian",
+    "requirements": [
+      "plate/45",
+      "wafer/24"
+    ]
+  },
+  "powerProduction": 0.9
+}

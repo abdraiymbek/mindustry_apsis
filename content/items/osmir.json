@@ -1,0 +1,10 @@
+{
+  "name": "Iridium",
+  "description": "Corrosion-resistant metal for high-current contacts and precision optics.",
+  "color": "afa1ff",
+  "hardness": 4,
+  "cost": 1,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

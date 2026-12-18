@@ -1,0 +1,48 @@
+{
+  "name": "Wafer furnace",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 2,
+  "requirements": [
+    "iron-sand/35",
+    "plate/20"
+  ],
+  "description": "Reduces silica with carbon. Keep a separate carbon line when switching to solar.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-mill",
+    "planet": "meridian",
+    "requirements": [
+      "iron-sand/105",
+      "plate/60"
+    ]
+  },
+  "craftTime": 75,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": false,
+  "consumes": {
+    "power": 1.4,
+    "items": [
+      "rock-crystal/3",
+      "hardcoal/1"
+    ]
+  },
+  "outputItem": "wafer/2",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "74f7ee"
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Pylon",
+  "type": "PowerNode",
+  "category": "power",
+  "size": 1,
+  "requirements": [
+    "iron-sand/5"
+  ],
+  "description": "Connect nearby buildings into a power grid.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-anchorage",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "maxNodes": 12,
+  "laserRange": 10
+}

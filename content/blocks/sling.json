@@ -1,0 +1,42 @@
+{
+  "name": "Cargo sling",
+  "type": "LaunchPad",
+  "category": "effect",
+  "size": 4,
+  "requirements": [
+    "plate/145",
+    "wafer/90"
+  ],
+  "description": "Feed a single material, tap the arrow and select another base. Launches 100 units every 20 seconds. Run several cycles before leaving.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-spill",
+    "planet": "meridian",
+    "requirements": [
+      "plate/435",
+      "wafer/270"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "buildVisibility": "campaignOnly",
+  "launchTime": 1200,
+  "itemCapacity": 100,
+  "consumes": {
+    "power": 6,
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.1
+    }
+  },
+  "hasPower": true,
+  "hasLiquids": true,
+  "liquidCapacity": 80
+}

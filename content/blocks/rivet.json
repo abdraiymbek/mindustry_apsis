@@ -1,0 +1,59 @@
+{
+  "name": "Rivet",
+  "type": "ItemTurret",
+  "category": "turret",
+  "size": 1,
+  "requirements": [
+    "iron-sand/18"
+  ],
+  "description": "A compact dual-purpose gun. Feed iron sand early. Steel punches through the first target.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-parapet",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "range": 168,
+  "reload": 16,
+  "rotateSpeed": 7,
+  "health": 270,
+  "shootSound": "shootDuo",
+  "hasPower": false,
+  "hasLiquids": true,
+  "liquidCapacity": 40,
+  "consumes": {
+    "coolant": {
+      "amount": 0.13
+    }
+  },
+  "ammoTypes": {
+    "iron-sand": {
+      "type": "BasicBulletType",
+      "damage": 15,
+      "speed": 4,
+      "lifetime": 44,
+      "width": 7,
+      "height": 12,
+      "frontColor": "fff9df",
+      "backColor": "ffb273",
+      "ammoMultiplier": 4
+    },
+    "plate": {
+      "type": "BasicBulletType",
+      "damage": 31,
+      "speed": 5,
+      "lifetime": 35,
+      "width": 7,
+      "height": 12,
+      "frontColor": "fff9df",
+      "backColor": "ffb273",
+      "pierce": true,
+      "pierceCap": 2,
+      "ammoMultiplier": 5
+    }
+  },
+  "maxAmmo": 45
+}

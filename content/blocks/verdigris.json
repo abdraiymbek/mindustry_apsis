@@ -1,0 +1,8 @@
+{
+  "type": "Floor",
+  "name": "Verdigris flats",
+  "variants": 5,
+  "shownPlanets": [
+    "meridian"
+  ]
+}

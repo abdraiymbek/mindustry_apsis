@@ -1,0 +1,23 @@
+{
+  "name": "Belt",
+  "type": "Conveyor",
+  "category": "distribution",
+  "size": 1,
+  "requirements": [
+    "iron-sand/1"
+  ],
+  "description": "Moves solids. Drag across another belt for a crossing or over a gap for a bridge.",
+  "alwaysUnlocked": true,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-auger",
+    "planet": "meridian",
+    "requirements": []
+  },
+  "speed": 0.052,
+  "displayedSpeed": 7.3,
+  "junctionReplacement": "crossing",
+  "bridgeReplacement": "span"
+}

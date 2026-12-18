@@ -1,0 +1,33 @@
+{
+  "name": "Walker works",
+  "type": "UnitFactory",
+  "category": "units",
+  "size": 3,
+  "requirements": [
+    "plate/125",
+    "wafer/65"
+  ],
+  "description": "Choose a chassis, feed the listed materials and keep the launch side clear. Tap to set a rally point.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-fab",
+    "planet": "meridian",
+    "requirements": [
+      "plate/375",
+      "wafer/195"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "sunward"
+      }
+    ]
+  },
+  "consumes": {
+    "power": 3.2
+  },
+  "hasPower": true
+}

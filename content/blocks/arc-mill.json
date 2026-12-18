@@ -1,0 +1,57 @@
+{
+  "name": "Induction mill",
+  "type": "GenericCrafter",
+  "category": "crafting",
+  "size": 4,
+  "requirements": [
+    "cermet/110",
+    "wafer/80"
+  ],
+  "description": "Reduce magnetite with electrolytic hydrogen. Trades power and water for a completely carbon-free steel line.",
+  "alwaysUnlocked": false,
+  "shownPlanets": [
+    "meridian"
+  ],
+  "research": {
+    "parent": "apsis-mill",
+    "planet": "meridian",
+    "requirements": [
+      "cermet/330",
+      "wafer/240"
+    ],
+    "objectives": [
+      {
+        "type": "SectorComplete",
+        "preset": "crosswind"
+      }
+    ]
+  },
+  "craftTime": 90,
+  "itemCapacity": 32,
+  "liquidCapacity": 110,
+  "hasPower": true,
+  "hasLiquids": true,
+  "consumes": {
+    "power": 8,
+    "items": [
+      "iron-sand/6"
+    ],
+    "liquid": {
+      "liquid": "water",
+      "amount": 0.15
+    }
+  },
+  "outputItem": "plate/5",
+  "drawer": {
+    "type": "DrawMulti",
+    "drawers": [
+      {
+        "type": "DrawDefault"
+      },
+      {
+        "type": "DrawGlowRegion",
+        "color": "ffc277"
+      }
+    ]
+  }
+}
